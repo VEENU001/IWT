@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Student Portal</title>
+    <meta charset="UTF-8">
+</head>
+
+<body>
+
+    <header>
+        <h1>Chitkara University</h1>
+        <p>Welcome to the Student Portal</p>
+    </header>
+    
+    <main>
+        <section id="home">
+            <h2>Home</h2>
+            <p>
+                Welcome to Chitkara University Student Portal.
+                Students can check their courses, attendance
+                and other academic information here.
+            </p>
+            <button type="button">View Details</button>
+        </section>
+
+        <hr>
+        <section id="profile">
+
+            <h2>My Profile</h2>
+
+            <p>Name: Veenu Garg</p>
+            <p>Course: B.E. CSE</p>
+            <p>University: Chitkara University</p>
+
+            <button type="button">Edit Profile</button>
+
+        </section>
+
+        <hr>
+        <section id="courses">
+
+            <h2>My Courses</h2>
+
+            <ul>
+                <li>C Programming</li>
+                <li>Web Development</li>
+                <li>Mathematics</li>
+            </ul>
+
+        </section>
+        <section id="attendance">
+
+            <h2>My Attendance</h2>
+
+            <table border="1">
+
+                <tr>
+                    <th>Subject</th>
+                    <th>Attendance</th>
+                </tr>
+
+                <tr>
+                    <td>C Programming</td>
+                    <td>90%</td>
+                </tr>
+
+                <tr>
+                    <td>Web Development</td>
+                    <td>85%</td>
+                </tr>
+
+                <tr>
+                    <td>Mathematics</td>
+                    <td>80%</td>
+                </tr>
+
+            </table>
+
+            <p>Your attendance details are updated.</p>
+
+        </section>
+        <section id="feedback">
+
+            <h2>Feedback Form</h2>
+
+            <form>
+
+                <label>Name:</label>
+                <input type="text" placeholder="Enter your name" required>
+
+                <br><br>
+
+                <label>Email:</label>
+                <input type="email" placeholder="Enter your email" required>
+
+                <br><br>
+
+                <label>Choose Subject:</label>
+
+                <select>
+                    <option>C Programming</option>
+                    <option>Web Development</option>
+                    <option>Mathematics</option>
+                </select>
+
+                <br><br>
+
+                <label>Your Feedback:</label>
+
+                <br>
+
+                <textarea rows="4" cols="30"
+                placeholder="Write your feedback"></textarea>
+
+                <br><br>
+
+                <button type="submit">Submit</button>
+
+                <button type="reset">Reset</button>
+            </form>
+        </section>
+    </main>
+</body>
+</html>

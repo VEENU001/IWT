@@ -1,0 +1,45 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background-color: darkred !important;
+}
+
+section {
+    scroll-margin-top: 20px;
+}
+
+#home img {
+    width: 80%;
+    max-height: 350px;
+    object-fit: cover;
+}
+
+.card {
+    height: 100%;
+    border: 1px solid gray;
+}
+
+.card:hover {
+    background-color: lightyellow;
+}
+
+footer {
+    margin-top: 10px;
+}
+
+@media (max-width: 600px) {
+
+    #home img {
+        width: 100%;
+        height: auto;
+    }
+
+    nav .nav-link {
+        padding: 8px;
+        font-size: 13px;
+    }
+
+}

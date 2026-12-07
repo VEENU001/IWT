@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Chitkara University</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: white;
+            margin: 0;
+        }
+
+        header {
+            background-color: #CE1815;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav {
+            background-color: black;
+            padding: 12px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+        }
+
+        nav a:hover {
+            color: red;
+        }
+
+        h2 {
+            color: #CE1815;
+            text-align: center;
+        }
+
+        h2::before {
+            content: "* ";
+        }
+
+        h2::after {
+            content: " *";
+        }
+
+        .content {
+            background-color: #f2f2f2;
+            margin: 20px;
+            padding: 20px;
+            text-align: center;
+        }
+
+        p::first-letter {
+            color: #CE1815;
+        }
+
+        button {
+            background-color: #CE1815;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+        }
+
+        button:hover {
+            background-color: darkred;
+        }
+
+        footer {
+            background-color: black;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Chitkara University</h1>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#courses">Courses</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="content" id="about">
+        <h2>About University</h2>
+        <p>
+            Chitkara University is a well-known university.
+            It provides good education and helps students
+            improve their knowledge and skills.
+        </p>
+    </div>
+
+    <div class="content" id="courses">
+        <h2>Courses</h2>
+        <p>Computer Science Engineering</p>
+        <p>Mechanical Engineering</p>
+        <p>Civil Engineering</p>
+        <p>Electrical Engineering</p>
+    </div>
+
+    <div class="content">
+        <h2>Facilities</h2>
+        <p>Library</p>
+        <p>Computer Labs</p>
+        <p>Sports Facilities</p>
+        <p>Placement Support</p>
+        <button>Know More</button>
+    </div>
+
+    <footer id="contact">
+        <p>Chitkara University</p>
+        <p>© 2026 All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
